@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Información Legal - DiabetesLog por EmpanaditaDev</title>
-    <meta name="description" content="Política de Privacidad, Términos y Condiciones, y proceso de eliminación de cuenta para DiabetesLog por EmpanaditaDev">
+    <title>Documentación Legal - EmpanaditaDev</title>
     <style>
         * {
             margin: 0;
@@ -16,169 +15,94 @@
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.6;
             color: #333;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background-color: #f5f5f5;
             padding: 20px;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
         }
 
         .container {
-            max-width: 1000px;
-            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
             background: white;
-            padding: 50px;
-            border-radius: 20px;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
         }
 
         .header {
             text-align: center;
-            margin-bottom: 50px;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 3px solid #4A90E2;
         }
 
-        .logo {
-            width: 100px;
-            height: 100px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            border-radius: 25px;
-            margin: 0 auto 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 3em;
-            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
-        }
-
-        .app-name {
-            color: #667eea;
-            font-size: 2.8em;
+        .company-name {
+            color: #4A90E2;
+            font-size: 2.5em;
             font-weight: 700;
-            margin-bottom: 5px;
-        }
-
-        .developer-name {
-            color: #666;
-            font-size: 1.2em;
             margin-bottom: 10px;
         }
 
         .subtitle {
             color: #666;
-            font-size: 1.3em;
-            font-weight: 300;
+            font-size: 1.1em;
         }
 
-        .cards-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-            margin: 40px 0;
-        }
-
-        .card {
-            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
-            padding: 30px;
-            border-radius: 15px;
-            text-decoration: none;
+        h2 {
             color: #2c3e50;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            cursor: pointer;
-            display: block;
+            font-size: 1.5em;
+            margin: 30px 0 20px 0;
         }
 
-        .card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        .app-section {
+            margin: 30px 0;
+            padding: 25px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #4A90E2;
         }
 
-        .card-icon {
-            font-size: 3.5em;
-            margin-bottom: 15px;
-            text-align: center;
-        }
-
-        .card-title {
+        .app-name {
+            color: #4A90E2;
             font-size: 1.4em;
             font-weight: 600;
-            margin-bottom: 10px;
-            color: #2c3e50;
-            text-align: center;
+            margin-bottom: 15px;
         }
 
-        .card-description {
-            font-size: 0.95em;
-            color: #555;
-            text-align: center;
+        .app-description {
+            color: #666;
+            margin-bottom: 20px;
             line-height: 1.5;
         }
 
-        .card-primary {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        .doc-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .doc-list li {
+            margin: 0;
+        }
+
+        .doc-link {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: white;
+            color: #4A90E2;
+            text-decoration: none;
+            border-radius: 5px;
+            border: 2px solid #4A90E2;
+            transition: all 0.3s;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        .doc-link:hover {
+            background-color: #4A90E2;
             color: white;
-        }
-
-        .card-primary .card-title,
-        .card-primary .card-description {
-            color: white;
-        }
-
-        .card-danger {
-            background: linear-gradient(135deg, #ff6b6b 0%, #ff8e8e 100%);
-            color: white;
-        }
-
-        .card-danger .card-title,
-        .card-danger .card-description {
-            color: white;
-        }
-
-        .info-section {
-            background: #f8f9fa;
-            padding: 30px;
-            border-radius: 15px;
-            margin: 40px 0;
-            border-left: 5px solid #667eea;
-        }
-
-        .info-section h2 {
-            color: #2c3e50;
-            margin-bottom: 15px;
-            font-size: 1.5em;
-        }
-
-        .info-section p {
-            color: #666;
-            margin: 10px 0;
-            font-size: 1.05em;
-        }
-
-        .stats {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: 20px;
-            margin: 30px 0;
-        }
-
-        .stat-box {
-            background: white;
-            padding: 20px;
-            border-radius: 12px;
-            text-align: center;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-
-        .stat-icon {
-            font-size: 2.5em;
-            margin-bottom: 10px;
-        }
-
-        .stat-label {
-            font-size: 0.9em;
-            color: #666;
-            font-weight: 600;
         }
 
         .footer {
@@ -187,23 +111,15 @@
             border-top: 2px solid #e0e0e0;
             text-align: center;
             color: #666;
+            font-size: 0.9em;
         }
 
-        .footer-links {
-            margin: 20px 0;
-        }
-
-        .footer-link {
-            color: #667eea;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: 500;
-            transition: color 0.3s ease;
-        }
-
-        .footer-link:hover {
-            color: #764ba2;
-            text-decoration: underline;
+        .intro {
+            background-color: #e8f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            text-align: center;
         }
 
         @media (max-width: 768px) {
@@ -211,16 +127,13 @@
                 padding: 10px;
             }
             .container {
-                padding: 30px;
+                padding: 20px;
             }
-            .app-name {
-                font-size: 2.2em;
+            .company-name {
+                font-size: 2em;
             }
-            .cards-grid {
-                grid-template-columns: 1fr;
-            }
-            .stats {
-                grid-template-columns: 1fr 1fr;
+            .app-section {
+                padding: 15px;
             }
         }
     </style>
@@ -228,89 +141,37 @@
 <body>
     <div class="container">
         <div class="header">
-            <div class="logo">💉</div>
+            <div class="company-name">EmpanaditaDev</div>
+            <p class="subtitle">Documentación Legal de Nuestras Aplicaciones</p>
+        </div>
+
+        <div class="intro">
+            <p>Bienvenido al centro de documentación legal de EmpanaditaDev. Aquí encontrarás los términos y condiciones, políticas de privacidad y procedimientos de cierre de cuenta para todas nuestras aplicaciones.</p>
+        </div>
+
+        <h2>Nuestras Aplicaciones</h2>
+
+        <div class="app-section">
             <div class="app-name">DiabetesLog</div>
-            <div class="developer-name">por <strong>EmpanaditaDev</strong></div>
-            <p class="subtitle">Información Legal y Privacidad</p>
-        </div>
-
-        <div class="info-section">
-            <h2>🔒 Comprometidos con tu Privacidad</h2>
-            <p>En <strong>EmpanaditaDev</strong>, tu privacidad y seguridad son nuestra prioridad. Aquí encontrarás toda la información sobre cómo protegemos tus datos de salud y tus derechos como usuario.</p>
-        </div>
-
-        <div class="cards-grid">
-            <a href="privacy-summary.html" class="card card-primary">
-                <div class="card-icon">⚡</div>
-                <div class="card-title">Resumen de Privacidad</div>
-                <div class="card-description">Resumen visual y amigable de nuestras prácticas de privacidad</div>
-            </a>
-
-            <a href="privacy-policy.html" class="card">
-                <div class="card-icon">📄</div>
-                <div class="card-title">Política de Privacidad</div>
-                <div class="card-description">Documento completo sobre cómo manejamos tus datos</div>
-            </a>
-
-            <a href="terms-of-service.html" class="card">
-                <div class="card-icon">📋</div>
-                <div class="card-title">Términos y Condiciones</div>
-                <div class="card-description">Términos legales de uso de DiabetesLog</div>
-            </a>
-
-            <a href="delete-account.html" class="card card-danger">
-                <div class="card-icon">🗑️</div>
-                <div class="card-title">Eliminar mi Cuenta</div>
-                <div class="card-description">Instrucciones completas para borrar tu cuenta y datos</div>
-            </a>
-        </div>
-
-        <div class="info-section">
-            <h2>✨ En pocas palabras</h2>
-            <div class="stats">
-                <div class="stat-box">
-                    <div class="stat-icon">🔐</div>
-                    <div class="stat-label">Cifrado Total</div>
-                </div>
-                <div class="stat-box">
-                    <div class="stat-icon">🚫</div>
-                    <div class="stat-label">Sin Publicidad</div>
-                </div>
-                <div class="stat-box">
-                    <div class="stat-icon">✅</div>
-                    <div class="stat-label">Tú Controlas tus Datos</div>
-                </div>
-                <div class="stat-box">
-                    <div class="stat-icon">❌</div>
-                    <div class="stat-label">No Vendemos Datos</div>
-                </div>
-            </div>
-        </div>
-
-        <div class="info-section">
-            <h2>⚕️ Importante: Descargo Médico</h2>
-            <p><strong>DiabetesLog NO es un dispositivo médico.</strong> Es una herramienta de registro personal desarrollada por <strong>EmpanaditaDev</strong>. No diagnostica, trata ni previene enfermedades. Siempre consulta con tu médico antes de tomar decisiones sobre tu tratamiento.</p>
-        </div>
-
-        <div class="info-section">
-            <h2>📞 ¿Necesitas ayuda?</h2>
-            <p><strong>Contacto:</strong> [AGREGAR EMAIL DE CONTACTO]</p>
-            <p><strong>Desarrollador:</strong> EmpanaditaDev</p>
-            <p><strong>Package ID:</strong> com.empanaditadev.diabeteslog</p>
-            <p style="margin-top: 15px;">Respondemos todas las consultas en un plazo máximo de 30 días.</p>
+            <p class="app-description">
+                Aplicación móvil para el registro y seguimiento personal de glucosa e insulina para personas con diabetes.
+            </p>
+            <ul class="doc-list">
+                <li>
+                    <a href="diabtes_log/terms-of-service.html" class="doc-link">📄 Términos y Condiciones</a>
+                </li>
+                <li>
+                    <a href="diabtes_log/privacy-policy.html" class="doc-link">🔒 Política de Privacidad</a>
+                </li>
+                <li>
+                    <a href="diabtes_log/delete-account.html" class="doc-link">🗑️ Cierre de Cuenta</a>
+                </li>
+            </ul>
         </div>
 
         <div class="footer">
-            <div class="footer-links">
-                <a href="privacy-summary.html" class="footer-link">Resumen</a>
-                <a href="privacy-policy.html" class="footer-link">Privacidad</a>
-                <a href="terms-of-service.html" class="footer-link">Términos</a>
-                <a href="delete-account.html" class="footer-link">Eliminar Cuenta</a>
-            </div>
-            <p style="color: #999; margin: 15px 0;">Última actualización: 11 de febrero de 2026</p>
-            <p><strong>DiabetesLog</strong> - Desarrollada por <strong>EmpanaditaDev</strong></p>
-            <p style="margin-top: 10px;"><strong>© 2026 EmpanaditaDev. Todos los derechos reservados.</strong></p>
-            <p style="margin-top: 10px; font-size: 0.9em;">Versión 1.0.0</p>
+            <p><strong>© 2026 EmpanaditaDev. Todos los derechos reservados.</strong></p>
+            <p style="margin-top: 10px;">Última actualización: 11 de febrero de 2026</p>
         </div>
     </div>
 </body>
