@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eliminar Cuenta - DiabetesLog por EmpanaditaDev</title>
+    <meta name="description" content="Instrucciones para solicitar la eliminación de tu cuenta de DiabetesLog. Información sobre datos que se borrarán y períodos de retención.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .app-name {
+            color: #667eea;
+            font-size: 2.5em;
+            font-weight: 700;
+        }
+
+        .developer-name {
+            color: #666;
+            font-size: 1.1em;
+            margin-top: 5px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 2em;
+            margin: 20px 0;
+        }
+
+        h2 {
+            color: #34495e;
+            font-size: 1.5em;
+            margin: 30px 0 15px 0;
+            padding-top: 10px;
+        }
+
+        h3 {
+            color: #667eea;
+            font-size: 1.2em;
+            margin: 20px 0 10px 0;
+        }
+
+        p {
+            margin: 15px 0;
+            font-size: 1.05em;
+            text-align: justify;
+        }
+
+        ul, ol {
+            margin: 15px 0 15px 30px;
+        }
+
+        li {
+            margin: 12px 0;
+            font-size: 1.05em;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 25px;
+            border-left: 5px solid #ff6b6b;
+            margin: 25px 0;
+            border-radius: 10px;
+        }
+
+        .important {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            padding: 25px;
+            border-left: 5px solid #dc3545;
+            margin: 25px 0;
+            border-radius: 10px;
+        }
+
+        .info-box {
+            background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+            padding: 25px;
+            border-left: 5px solid #17a2b8;
+            margin: 25px 0;
+            border-radius: 10px;
+        }
+
+        .success-box {
+            background: linear-gradient(135deg, #d4fc79 0%, #96e6a1 100%);
+            padding: 25px;
+            border-left: 5px solid #28a745;
+            margin: 25px 0;
+            border-radius: 10px;
+        }
+
+        .steps {
+            counter-reset: step-counter;
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .steps li {
+            counter-increment: step-counter;
+            position: relative;
+            padding: 20px 20px 20px 70px;
+            margin: 20px 0;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 5px solid #667eea;
+        }
+
+        .steps li::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.3em;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .data-table th, .data-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .data-table th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            font-weight: 600;
+        }
+
+        .data-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .data-table tr:hover {
+            background: #f8f9fa;
+        }
+
+        .status-deleted {
+            color: #dc3545;
+            font-weight: 600;
+        }
+
+        .status-kept {
+            color: #28a745;
+            font-weight: 600;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+            margin: 30px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: #667eea;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding: 20px 20px 20px 100px;
+            margin: 20px 0;
+        }
+
+        .timeline-marker {
+            position: absolute;
+            left: 38px;
+            top: 25px;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: 3px solid white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        .timeline-content {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 3px solid #667eea;
+        }
+
+        .timeline-time {
+            color: #667eea;
+            font-weight: 600;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+            margin: 15px 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+        }
+
+        .cta-button-secondary {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .footer {
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #e0e0e0;
+            text-align: center;
+            color: #666;
+        }
+
+        .emoji {
+            font-size: 1.3em;
+            margin-right: 8px;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            .container {
+                padding: 25px;
+            }
+            .app-name {
+                font-size: 2em;
+            }
+            h1 {
+                font-size: 1.6em;
+            }
+            .steps li {
+                padding-left: 70px;
+            }
+            .timeline::before {
+                left: 20px;
+            }
+            .timeline-marker {
+                left: 8px;
+            }
+            .timeline-item {
+                padding-left: 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-section">
+                <span style="font-size: 3em;">💉</span>
+                <div>
+                    <div class="app-name">DiabetesLog</div>
+                    <div class="developer-name">por <strong>EmpanaditaDev</strong></div>
+                </div>
+            </div>
+            <h1>Eliminar mi Cuenta</h1>
+            <p style="color: #666; margin-top: 10px;">Información completa sobre el proceso de eliminación de datos</p>
+        </div>
+
+        <div class="important">
+            <h3><span class="emoji">⚠️</span>Antes de Continuar</h3>
+            <p><strong>La eliminación de cuenta es permanente e irreversible.</strong> Una vez completado el proceso, no podremos recuperar tus datos. Te recomendamos exportar tus registros antes de proceder.</p>
+        </div>
+
+        <h2><span class="emoji">📋</span>Cómo Solicitar la Eliminación de tu Cuenta</h2>
+        
+        <p>Tienes dos opciones para eliminar tu cuenta de <strong>DiabetesLog</strong>:</p>
+
+        <h3>Opción 1: Desde la Aplicación (Recomendado)</h3>
+        <ol class="steps">
+            <li>
+                <strong>Abre la aplicación DiabetesLog</strong>
+                <p>Inicia sesión con tu cuenta de Google</p>
+            </li>
+            <li>
+                <strong>Ve a Configuración o Perfil</strong>
+                <p>Busca el ícono de ajustes o tu foto de perfil</p>
+            </li>
+            <li>
+                <strong>Desplázate hasta "Zona de Peligro"</strong>
+                <p>Encontrarás la opción "Eliminar mi cuenta" al final de la página</p>
+            </li>
+            <li>
+                <strong>Toca "Eliminar mi cuenta"</strong>
+                <p>Lee el aviso y confirma la acción</p>
+            </li>
+            <li>
+                <strong>Confirma dos veces</strong>
+                <p>Por seguridad, te pediremos confirmar la eliminación dos veces</p>
+            </li>
+            <li>
+                <strong>Tu cuenta será eliminada</strong>
+                <p>Recibirás una confirmación en pantalla</p>
+            </li>
+        </ol>
+
+        <h3>Opción 2: Por Correo Electrónico</h3>
+        <ol class="steps">
+            <li>
+                <strong>Envía un correo a nuestro equipo de soporte</strong>
+                <p>Correo: <strong>[AGREGAR EMAIL DE CONTACTO]</strong></p>
+            </li>
+            <li>
+                <strong>Asunto: "Solicitud de eliminación de cuenta - DiabetesLog"</strong>
+                <p>Esto ayudará a procesar tu solicitud más rápidamente</p>
+            </li>
+            <li>
+                <strong>Incluye en el mensaje:</strong>
+                <ul style="margin-top: 10px;">
+                    <li>El email asociado a tu cuenta de DiabetesLog</li>
+                    <li>Confirmación de que deseas eliminar todos tus datos</li>
+                    <li>Opcional: Motivo de la eliminación (nos ayuda a mejorar)</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Verificación de identidad</strong>
+                <p>Responderemos confirmando tu identidad (por seguridad)</p>
+            </li>
+            <li>
+                <strong>Confirmación final</strong>
+                <p>Una vez verificada tu identidad, procederemos con la eliminación</p>
+            </li>
+            <li>
+                <strong>Recibirás confirmación</strong>
+                <p>Te enviaremos un email confirmando que tu cuenta ha sido eliminada</p>
+            </li>
+        </ol>
+
+        <div class="info-box">
+            <h3><span class="emoji">⏱️</span>Tiempo de Respuesta</h3>
+            <p><strong>Desde la app:</strong> Inmediato</p>
+            <p><strong>Por correo electrónico:</strong> Respuesta en 24-48 horas, eliminación en 48-72 horas máximo</p>
+        </div>
+
+        <h2><span class="emoji">🗑️</span>Datos que se Eliminarán</h2>
+
+        <p>Cuando solicitas la eliminación de tu cuenta, <strong>EmpanaditaDev</strong> eliminará permanentemente los siguientes datos:</p>
+
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Tipo de Dato</th>
+                    <th>Descripción</th>
+                    <th>Acción</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Registros de Glucosa</strong></td>
+                    <td>Todos tus valores de glucosa en sangre con fecha y hora</td>
+                    <td class="status-deleted">❌ ELIMINADO</td>
+                </tr>
+                <tr>
+                    <td><strong>Registros de Insulina</strong></td>
+                    <td>Dosis de corrección y bolus registradas</td>
+                    <td class="status-deleted">❌ ELIMINADO</td>
+                </tr>
+                <tr>
+                    <td><strong>Notas Personales</strong></td>
+                    <td>Notas asociadas a tus registros</td>
+                    <td class="status-deleted">❌ ELIMINADO</td>
+                </tr>
+                <tr>
+                    <td><strong>Tabla de Corrección</strong></td>
+                    <td>Tu tabla personalizada de rangos de insulina</td>
+                    <td class="status-deleted">❌ ELIMINADO</td>
+                </tr>
+                <tr>
+                    <td><strong>Información de Perfil</strong></td>
+                    <td>Nombre, email, foto de perfil</td>
+                    <td class="status-deleted">❌ ELIMINADO</td>
+                </tr>
+                <tr>
+                    <td><strong>Configuraciones</strong></td>
+                    <td>Preferencias y ajustes de la aplicación</td>
+                    <td class="status-deleted">❌ ELIMINADO</td>
+                </tr>
+                <tr>
+                    <td><strong>Datos de Autenticación</strong></td>
+                    <td>Tokens y sesiones</td>
+                    <td class="status-deleted">❌ ELIMINADO</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2><span class="emoji">📅</span>Cronograma de Eliminación</h2>
+
+        <p>El proceso de eliminación sigue un cronograma específico para garantizar la seguridad y cumplir con nuestras obligaciones legales:</p>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-time">Día 0 - Solicitud Recibida</div>
+                    <p>Tu solicitud de eliminación de cuenta es recibida y procesada.</p>
+                    <ul>
+                        <li>Tu cuenta se marca para eliminación</li>
+                        <li>Se cierra tu sesión en todos los dispositivos</li>
+                        <li>Ya no podrás acceder a la aplicación</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-time">Día 1-30 - Eliminación de Base de Datos Principal</div>
+                    <p><strong>Período de retención: Máximo 30 días</strong></p>
+                    <ul>
+                        <li>Todos tus datos se eliminan de la base de datos de producción</li>
+                        <li>Tus registros de salud dejan de ser accesibles</li>
+                        <li>Tu perfil y cuenta se eliminan permanentemente</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-time">Día 31-90 - Eliminación de Copias de Respaldo</div>
+                    <p><strong>Período de retención adicional: 90 días desde la solicitud</strong></p>
+                    <ul>
+                        <li>Por razones de seguridad técnica, mantenemos copias de respaldo encriptadas</li>
+                        <li>Estas copias se eliminan automáticamente después de 90 días</li>
+                        <li>Durante este período, los datos NO son accesibles ni utilizados</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-time">Día 91+ - Eliminación Completa</div>
+                    <p><strong>Proceso completado</strong></p>
+                    <ul>
+                        <li>✅ Todos tus datos han sido eliminados permanentemente</li>
+                        <li>✅ No queda ningún registro de tu información en nuestros sistemas</li>
+                        <li>✅ La eliminación es irreversible</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="highlight">
+            <h3><span class="emoji">⚖️</span>Retención por Obligación Legal</h3>
+            <p><strong>Excepción:</strong> En casos excepcionales, podemos estar obligados por ley a conservar ciertos datos por más tiempo (por ejemplo, por orden judicial o requisitos contables). Si esto aplica a tu cuenta, te notificaremos específicamente.</p>
+        </div>
+
+        <h2><span class="emoji">📤</span>Exporta tus Datos Antes de Eliminar</h2>
+
+        <div class="success-box">
+            <h3>💡 Recomendación Importante</h3>
+            <p><strong>Antes de eliminar tu cuenta, te recomendamos exportar tus datos.</strong> Una vez eliminados, no podremos recuperarlos.</p>
+            
+            <p style="margin-top: 15px;"><strong>Cómo exportar:</strong></p>
+            <ol>
+                <li>Abre DiabetesLog</li>
+                <li>Ve a "Historial"</li>
+                <li>Toca el botón "Exportar"</li>
+                <li>Guarda el archivo CSV en un lugar seguro</li>
+            </ol>
+
+            <p style="margin-top: 15px;">Este archivo incluye todos tus registros de glucosa, insulina y notas. Puedes abrirlo en Excel, Google Sheets o compartirlo con tu médico.</p>
+        </div>
+
+        <h2><span class="emoji">❓</span>Preguntas Frecuentes</h2>
+
+        <h3>¿Puedo recuperar mi cuenta después de eliminarla?</h3>
+        <p><strong>No.</strong> La eliminación es permanente e irreversible. Una vez completado el proceso (después de 30 días), todos tus datos se eliminan permanentemente y no pueden ser recuperados.</p>
+
+        <h3>¿Qué pasa si cambio de opinión durante los 30 días?</h3>
+        <p>Una vez iniciado el proceso de eliminación, tu cuenta queda inactiva inmediatamente. Si deseas cancelar la eliminación, contáctanos lo antes posible a <strong>[AGREGAR EMAIL DE CONTACTO]</strong>. Evaluaremos si es posible detener el proceso según el tiempo transcurrido.</p>
+
+        <h3>¿Google también eliminará mis datos?</h3>
+        <p>Solo eliminamos los datos almacenados en <strong>DiabetesLog</strong>. Tu cuenta de Google permanece activa. Si utilizaste Google OAuth para iniciar sesión, tu información de Google (email, nombre, foto) no se ve afectada.</p>
+
+        <h3>¿Se eliminarán mis datos de los backups?</h3>
+        <p>Sí. Las copias de respaldo se eliminan automáticamente después de <strong>90 días</strong> desde tu solicitud de eliminación. Durante este período, los datos permanecen encriptados y no son accesibles.</p>
+
+        <h3>¿Recibiré confirmación de la eliminación?</h3>
+        <p>Sí. Te enviaremos un email de confirmación cuando:</p>
+        <ul>
+            <li>Recibamos tu solicitud</li>
+            <li>Se complete la eliminación de la base de datos principal (día 30)</li>
+        </ul>
+
+        <h3>¿Puedo crear una nueva cuenta después?</h3>
+        <p>Sí. Puedes crear una nueva cuenta de <strong>DiabetesLog</strong> en cualquier momento, pero será completamente nueva y sin ninguno de tus datos anteriores.</p>
+
+        <h2><span class="emoji">🔒</span>Seguridad y Privacidad</h2>
+
+        <div class="info-box">
+            <p><strong>EmpanaditaDev</strong> toma muy en serio la privacidad y seguridad de tus datos de salud. El proceso de eliminación cumple con:</p>
+            <ul>
+                <li>✅ <strong>GDPR</strong> (Reglamento General de Protección de Datos de la UE)</li>
+                <li>✅ <strong>Políticas de Google Play Store</strong></li>
+                <li>✅ <strong>Mejores prácticas de la industria</strong></li>
+            </ul>
+            <p style="margin-top: 15px;">Nunca vendemos ni compartimos tus datos con terceros. La eliminación es completa y permanente.</p>
+        </div>
+
+        <h2><span class="emoji">📞</span>¿Necesitas Ayuda?</h2>
+
+        <div class="info-box">
+            <p><strong>Contacto de Soporte - EmpanaditaDev</strong></p>
+            <ul style="margin-top: 10px;">
+                <li><strong>Email:</strong> [AGREGAR EMAIL DE CONTACTO]</li>
+                <li><strong>Asunto sugerido:</strong> "Solicitud de eliminación de cuenta - DiabetesLog"</li>
+                <li><strong>Tiempo de respuesta:</strong> 24-48 horas</li>
+            </ul>
+            <p style="margin-top: 15px;">Si tienes preguntas sobre el proceso de eliminación o necesitas asistencia, no dudes en contactarnos.</p>
+        </div>
+
+        <div style="text-align: center; margin: 40px 0;">
+            <a href="privacy-policy.html" class="cta-button">📄 Ver Política de Privacidad Completa</a>
+            <a href="terms-of-service.html" class="cta-button cta-button-secondary">📋 Términos y Condiciones</a>
+        </div>
+
+        <div class="footer">
+            <p><strong>DiabetesLog</strong> - Desarrollada por <strong>EmpanaditaDev</strong></p>
+            <p style="margin: 15px 0;">Package ID: com.empanaditadev.diabeteslog</p>
+            <p style="color: #999; margin: 15px 0;">Última actualización: 11 de febrero de 2026</p>
+            <p><strong>© 2026 EmpanaditaDev. Todos los derechos reservados.</strong></p>
+        </div>
+    </div>
+</body>
+</html>
